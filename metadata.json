@@ -1,0 +1,6 @@
+{
+  "name": "Página de Cumpleaños para Desire",
+  "description": "Página web interactiva de cumpleaños con girasoles, atardecer, cielo estrellado, animaciones de viento, fuegos artificiales, música y carta de Stiven para Desire.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

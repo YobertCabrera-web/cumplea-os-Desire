@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños, Desire 🌻</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Pantalla de Carga -->
+    <div id="loader" class="loader-screen">
+        <div class="sunflower-loader">
+            <div class="loader-petals"></div>
+            <div class="loader-center">🌻</div>
+        </div>
+        <p class="loader-text">Preparando una sorpresa especial...</p>
+    </div>
+
+    <!-- Canvas de Animación (Atardecer, Girasoles, Estrellas, Fuegos Artificiales) -->
+    <canvas id="mainCanvas"></canvas>
+
+    <!-- Fondo de Gradientes Dinámicos -->
+    <div id="skyBackground" class="sky-sunset"></div>
+    <div id="lightRays" class="light-rays"></div>
+
+    <!-- Música de fondo (Prepara music/me-gusta.mp3) -->
+    <audio id="bgMusic" src="music/me-gusta.mp3" preload="auto" loop></audio>
+
+    <!-- Reproductor / Control de Música Superior -->
+    <div id="musicControls" class="music-player-bar hidden">
+        <div class="song-info">
+            <span class="music-icon">🎵</span>
+            <div class="song-details">
+                <span class="song-title">ME GUSTAS CC</span>
+                <span class="song-artist">ROA</span>
+            </div>
+        </div>
+        <div class="player-buttons">
+            <button id="toggleMusicBtn" class="icon-btn" title="Reproducir/Pausar Música">
+                <span id="musicPlayIcon">⏸️</span>
+            </button>
+            <button id="muteMusicBtn" class="icon-btn" title="Silenciar">
+                <span id="musicMuteIcon">🔊</span>
+            </button>
+        </div>
+        <div class="equalizer">
+            <div class="eq-bar"></div>
+            <div class="eq-bar"></div>
+            <div class="eq-bar"></div>
+            <div class="eq-bar"></div>
+        </div>
+    </div>
+
+    <!-- Contenedor Principal de la Experiencia -->
+    <main class="app-container">
+
+        <!-- PRIMERA PANTALLA: Bienvenida -->
+        <section id="welcomeScreen" class="screen active">
+            <div class="glass-card welcome-card">
+                <div class="sunflower-badge">🌻</div>
+                <h1 class="welcome-quote">
+                    "Hay personas que iluminan la vida de los demás..."
+                </h1>
+                <p class="welcome-subtitle">Una sorpresa preparada para ti con mucho cariño</p>
+                
+                <button id="startBtn" class="btn-discover">
+                    <span class="btn-icon">🌻</span>
+                    <span class="btn-text">Descubrir sorpresa</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- SECCIÓN DE CARTA Y RECUERDO -->
+        <section id="contentOverlay" class="screen overlay-screen hidden">
+            <!-- Carta con Efecto Máquina de Escribir -->
+            <div id="letterCard" class="glass-card letter-card hidden">
+                <div class="card-header">
+                    <span class="letter-tag">Para: Desire</span>
+                    <span class="letter-decoration">🌻 ✨</span>
+                </div>
+                
+                <div class="letter-body">
+                    <p id="typewriterText" class="typewriter-content"></p>
+                    <span id="cursor" class="typing-cursor">|</span>
+                </div>
+            </div>
+
+            <!-- Sección Recuerdo "Todo comenzó..." -->
+            <div id="memoryCard" class="glass-card memory-card hidden">
+                <div class="memory-header">
+                    <span class="memory-sparkle">✨</span>
+                    <h2>Todo comenzó...</h2>
+                    <span class="memory-sparkle">✨</span>
+                </div>
+                <div class="memory-date-badge">
+                    <span class="date-number">2</span>
+                    <span class="date-month">de mayo</span>
+                </div>
+                <p class="memory-text">Desde ese día nació una amistad muy especial.</p>
+            </div>
+
+            <!-- Tarjeta Final del Corazón -->
+            <div id="finalCard" class="glass-card final-card hidden">
+                <div class="final-sunflower">🌻</div>
+                <h2 class="final-title">¡Feliz cumpleaños!</h2>
+                <p class="final-message">Gracias por existir.</p>
+                <div class="final-divider"></div>
+                <p class="final-signature">Con mucho cariño,<br><strong>Stiven</strong></p>
+                <button id="replayBtn" class="btn-replay">
+                    <span>✨ Repetir experiencia</span>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
